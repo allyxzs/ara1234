@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="298" viewBox="0 0 640 298">
+<rect width="640" height="298" fill="#0d0b26"/>
+<text x="24" y="40" fill="#ffffff" font-size="20" font-weight="bold">ARA 1234 · savings score per scenario</text>
+<text x="24" y="86" fill="#f4f1f8" font-size="14">S3 Process fix + sampling</text><rect x="24" y="94" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="94" width="520.0" height="14" rx="7" fill="#7c6cff"/><text x="556" y="106" fill="#4db8ff" font-size="14" font-weight="bold">100.0</text>
+<text x="24" y="138" fill="#f4f1f8" font-size="14">S2 Vision camera</text><rect x="24" y="146" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="146" width="381.9" height="14" rx="7" fill="#7c6cff"/><text x="556" y="158" fill="#4db8ff" font-size="14" font-weight="bold">73.45</text>
+<text x="24" y="190" fill="#f4f1f8" font-size="14">S1 Current inspection</text><rect x="24" y="198" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="198" width="326.6" height="14" rx="7" fill="#7c6cff"/><text x="556" y="210" fill="#4db8ff" font-size="14" font-weight="bold">62.81</text>
+<text x="24" y="242" fill="#f4f1f8" font-size="14">S4 No inspection</text><rect x="24" y="250" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="250" width="0.0" height="14" rx="7" fill="#7c6cff"/><text x="556" y="262" fill="#4db8ff" font-size="14" font-weight="bold">0.0</text>
+</svg>
